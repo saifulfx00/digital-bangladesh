@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ডিজিটাল বাংলাদেশ — প্রযুক্তি, শিক্ষা, চাকরি, ফ্রিল্যান্সিং ও দৈনন্দিন জীবনের দরকারি তথ্য।">
+<title>ডিজিটাল বাংলাদেশ | তথ্য জানুন, এগিয়ে যান</title>
+<style>
+:root{--navy:#102a43;--blue:#1769aa;--teal:#0d9488;--ink:#172b4d;--muted:#62748a;--bg:#f4f8fc;--line:#e4ebf2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali","Hind Siliguri",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.top{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 0}.brand{font-weight:900;font-size:1.35rem;color:var(--navy)}.brand span{color:var(--teal)}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.94rem;color:#42566e}nav a:hover{color:var(--teal)}
+.hero{background:linear-gradient(120deg,#102a43,#1769aa 65%,#0d9488);color:#fff;padding:58px 0 52px}.hero-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:center}.eyebrow{font-size:.85rem;letter-spacing:.04em;color:#c9f4ef;font-weight:700}.hero h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.2;margin:12px 0}.hero p{color:#e4f2fb;max-width:620px}.hero-card{background:#ffffff18;border:1px solid #ffffff40;border-radius:18px;padding:22px;backdrop-filter:blur(4px)}.hero-card strong{font-size:1.1rem}.hero-card ul{padding-left:20px;color:#e8f5fb}
+.search{display:flex;gap:8px;margin-top:22px;max-width:520px}.search input{min-width:0;flex:1;padding:12px 14px;border:0;border-radius:9px;font:inherit}.search button,.btn{border:0;border-radius:9px;background:#f5c451;color:#26384a;font-weight:800;padding:11px 17px;cursor:pointer;font:inherit}
+main{padding:34px 0 55px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:16px}.section-head h2{margin:0;font-size:1.55rem}.section-head p{margin:0;color:var(--muted);font-size:.92rem}.categories{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:34px}.cat{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px;text-align:center;font-weight:750}.cat b{display:block;font-size:1.55rem;margin-bottom:4px}.cat:hover{border-color:#8bc9c2;transform:translateY(-2px)}
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.article{background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden;display:flex;flex-direction:column}.art-img{height:145px;display:grid;place-items:center;font-size:2.7rem;background:linear-gradient(135deg,#d9f0f3,#e6eefb)}.article-body{padding:17px;display:flex;flex-direction:column;flex:1}.tag{font-size:.78rem;color:var(--teal);font-weight:800}.article h3{font-size:1.12rem;line-height:1.45;margin:7px 0}.article p{font-size:.92rem;color:var(--muted);margin:0 0 15px}.read{margin-top:auto;color:var(--blue);font-weight:800;font-size:.9rem}
+.notice{background:#eaf5ff;border-left:4px solid var(--blue);padding:16px 18px;border-radius:9px;margin-top:28px;color:#36536e}
+footer{background:var(--navy);color:#d9e7f2;padding:30px 0}footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer p{margin:5px 0;color:#b8cad9;font-size:.9rem}.footlinks{display:flex;gap:16px;flex-wrap:wrap;font-size:.9rem}
+.hidden{display:none!important}
+@media(max-width:760px){.top{align-items:flex-start;flex-direction:column}nav{gap:12px}.hero-grid{grid-template-columns:1fr}.categories{grid-template-columns:repeat(2,1fr)}.articles{grid-template-columns:1fr}.hero{padding:42px 0}.section-head{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="#">ডিজিটাল <span>বাংলাদেশ</span></a>
+<nav aria-label="প্রধান মেনু"><a href="#home">হোম</a><a href="#categories">ক্যাটাগরি</a><a href="#articles">সর্বশেষ লেখা</a><a href="#about">আমাদের সম্পর্কে</a><a href="#contact">যোগাযোগ</a></nav>
+</div></header>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">তথ্য জানুন • দক্ষতা বাড়ান • এগিয়ে যান</div>
+<h1>প্রয়োজনীয় ডিজিটাল তথ্য, এখন বাংলায়</h1>
+<p>প্রযুক্তি, শিক্ষা, চাকরি, ফ্রিল্যান্সিং ও দৈনন্দিন জীবনের দরকারি বিষয় সহজ ভাষায় জানুন।</p>
+<form class="search" onsubmit="event.preventDefault();searchArticles()"><input id="q" type="search" placeholder="কোন বিষয় খুঁজছেন?" aria-label="লেখা খুঁজুন"><button type="submit">খুঁজুন</button></form>
+</div>
+<div class="hero-card"><strong>ডিজিটাল বাংলাদেশে স্বাগতম</strong><ul><li>সহজ ভাষায় তথ্য ও গাইড</li><li>নতুনদের জন্য শেখার উপকরণ</li><li>নিয়মিত নতুন লেখা প্রকাশের পরিকল্পনা</li></ul></div>
+</div></section>
+<main class="wrap">
+<section id="categories"><div class="section-head"><h2>বিষয়ভিত্তিক বিভাগ</h2><p>আপনার পছন্দের বিষয় বেছে নিন</p></div>
+<div class="categories">
+<a class="cat" href="#articles" onclick="filterCategory('প্রযুক্তি')"><b>📱</b>প্রযুক্তি</a>
+<a class="cat" href="#articles" onclick="filterCategory('শিক্ষা')"><b>🎓</b>শিক্ষা</a>
+<a class="cat" href="#articles" onclick="filterCategory('চাকরি')"><b>💼</b>চাকরি</a>
+<a class="cat" href="#articles" onclick="filterCategory('ফ্রিল্যান্সিং')"><b>💻</b>ফ্রিল্যান্সিং</a>
+<a class="cat" href="#articles" onclick="filterCategory('দৈনন্দিন টিপস')"><b>💡</b>দৈনন্দিন টিপস</a>
+</div></section>
+<section id="articles"><div class="section-head"><h2>শুরু করার জন্য কিছু বিষয়</h2><p id="resultCount">নমুনা বিষয়বস্তু</p></div>
+<div class="articles" id="articleList">
+<article class="article" data-category="প্রযুক্তি"><div class="art-img">📱</div><div class="article-body"><span class="tag">প্রযুক্তি</span><h3>স্মার্টফোন নিরাপদে ব্যবহারের ৭টি অভ্যাস</h3><p>অ্যাপের অনুমতি, শক্তিশালী পাসওয়ার্ড ও সফটওয়্যার আপডেট নিয়ে প্রাথমিক নির্দেশনা।</p><a class="read" href="#contact">আরও পড়ুন →</a></div></article>
+<article class="article" data-category="শিক্ষা"><div class="art-img">📚</div><div class="article-body"><span class="tag">শিক্ষা</span><h3>অনলাইনে শেখার জন্য কার্যকর রুটিন তৈরি</h3><p>লক্ষ্য নির্ধারণ, বিরতি নেওয়া এবং শেখা বিষয় অনুশীলনের সহজ কৌশল।</p><a class="read" href="#contact">আরও পড়ুন →</a></div></article>
+<article class="article" data-category="চাকরি"><div class="art-img">📝</div><div class="article-body"><span class="tag">চাকরি</span><h3>একটি পরিষ্কার ও গোছানো CV তৈরির প্রাথমিক ধাপ</h3><p>নিজের দক্ষতা, শিক্ষা ও অভিজ্ঞতা সঠিকভাবে উপস্থাপনের পরামর্শ।</p><a class="read" href="#contact">আরও পড়ুন →</a></div></article>
+<article class="article" data-category="ফ্রিল্যান্সিং"><div class="art-img">🌐</div><div class="article-body"><span class="tag">ফ্রিল্যান্সিং</span><h3>ফ্রিল্যান্সিং শেখা শুরু করবেন যেভাবে</h3><p>একটি দক্ষতা বেছে নেওয়া, অনুশীলন এবং কাজের নমুনা তৈরির ধারণা।</p><a class="read" href="#contact">আরও পড়ুন →</a></div></article>
+<article class="article" data-category="দৈনন্দিন টিপস"><div class="art-img">🔐</div><div class="article-body"><span class="tag">দৈনন্দিন টিপস</span><h3>অনলাইনে প্রতারণা চিনবেন কীভাবে</h3><p>অপরিচিত লিংক, ভুয়া অফার ও ব্যক্তিগত তথ্য চাওয়ার ক্ষেত্রে সতর্কতা।</p><a class="read" href="#contact">আরও পড়ুন →</a></div></article>
+<article class="article" data-category="প্রযুক্তি"><div class="art-img">🤖</div><div class="article-body"><span class="tag">প্রযুক্তি</span><h3>কৃত্রিম বুদ্ধিমত্তা কীভাবে কাজে লাগাবেন</h3><p>পড়াশোনা, পরিকল্পনা ও দৈনন্দিন কাজের সহায়ক হিসেবে AI ব্যবহারের পরিচিতি।</p><a class="read" href="#contact">আরও পড়ুন →</a></div></article>
+</div>
+</section>
+<div class="notice"><strong>সম্পাদকের নোট:</strong> এখানে দেখানো লেখাগুলো নমুনা। প্রকাশের আগে তথ্য যাচাই করে নিজের মৌলিক, উপকারী লেখা যোগ করুন। চাকরি বা সরকারি বিজ্ঞপ্তির ক্ষেত্রে মূল সূত্র ও প্রকাশের তারিখ উল্লেখ করুন।</div>
+<section id="about" style="padding-top:32px"><div class="section-head"><h2>আমাদের সম্পর্কে</h2></div><p>ডিজিটাল বাংলাদেশ একটি বাংলা তথ্যভিত্তিক ওয়েবসাইটের নমুনা, যেখানে প্রযুক্তি, শিক্ষা, চাকরি, অনলাইন দক্ষতা ও দৈনন্দিন জীবনের উপকারী তথ্য সহজভাবে তুলে ধরার লক্ষ্য রয়েছে।</p></section>
+<section id="contact" style="padding-top:18px"><div class="section-head"><h2>যোগাযোগ</h2></div><p>আপনার মতামত বা লেখা পাঠাতে: <strong>আপনার ইমেইল ঠিকানা এখানে যোগ করুন</strong></p></section>
+</main>
+<footer><div class="wrap foot"><div><strong>ডিজিটাল বাংলাদেশ</strong><p>তথ্য জানুন, এগিয়ে যান।</p></div><div class="footlinks"><a href="#about">আমাদের সম্পর্কে</a><a href="#contact">যোগাযোগ</a><a href="#home">উপরে যান ↑</a></div></div></footer>
+<script>
+function filterCategory(category){document.querySelectorAll('.article').forEach(card=>{card.classList.toggle('hidden',card.dataset.category!==category)});document.getElementById('resultCount').textContent=category+' বিভাগের লেখা';}
+function searchArticles(){const q=document.getElementById('q').value.trim().toLowerCase();let count=0;document.querySelectorAll('.article').forEach(card=>{const match=card.innerText.toLowerCase().includes(q);card.classList.toggle('hidden',!!q&&!match);if(!q||match)count++});document.getElementById('resultCount').textContent=count+'টি লেখা পাওয়া গেছে';}
+</script>
+</body></html>
