@@ -62,5 +62,9 @@ footer{background:var(--navy);color:#d9e7f2;padding:30px 0}footer .foot{display:
 <script>
 function filterCategory(category){document.querySelectorAll('.article').forEach(card=>{card.classList.toggle('hidden',card.dataset.category!==category)});document.getElementById('resultCount').textContent=category+' বিভাগের লেখা';}
 function searchArticles(){const q=document.getElementById('q').value.trim().toLowerCase();let count=0;document.querySelectorAll('.article').forEach(card=>{const match=card.innerText.toLowerCase().includes(q);card.classList.toggle('hidden',!!q&&!match);if(!q||match)count++});document.getElementById('resultCount').textContent=count+'টি লেখা পাওয়া গেছে';}
-</script>
+</script><div class="article-link">
+  <h2>আমাদের নতুন আর্টিকেল</h2>
+  <p>ডিজিটাল প্রযুক্তি কী? আমাদের জীবনে এর ১০টি ব্যবহার</p>
+  <a href="article.html">সম্পূর্ণ আর্টিকেল পড়ুন →</a>
+</div>
 </body></html>
